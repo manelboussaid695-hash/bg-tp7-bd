@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Formulaire de suppression d'une personne -->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Supprimer une personne</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="container form-container">
+            <form action="/deletePerson" method="POST">
+                <p>
+                    <label for="form_id">id:</label>
+                    <input type="number" name="valId" id="form_id" required>
+                </p>
+                <!-- Annuler : retour à l'accueil -->
+                <input type="submit" value="Supprimer" class="btn btn-supprimer">
+                <a href="/" class="btn btn-annuler">Annuler</a>
+            </form>
+        </div>
+    </body>
+</html>

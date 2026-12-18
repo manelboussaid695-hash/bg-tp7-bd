@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- Page d'accueil : liste des personnes -->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Gestion Persons</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="container">
+            <table id="tablePersons" class="tablePersons">
+                <thead>
+                    <tr>
+                        <th class="col-num">N°</th>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th class="col-points">Points</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Une ligne par personne : p = (id, nom, prenom, points) -->
+                    {% for p in data %}
+                    <tr>
+                        <td class="col-num">{{ p[0] }}</td>
+                        <td>{{ p[1] }}</td>
+                        <td>{{ p[2] }}</td>
+                        <td class="col-points">{{ p[3] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <!-- Nombre de lignes et total des points -->
+            <div class="footer">
+                <span id="nbLignes">{{ nbLignes }} ligne(s)</span>
+                <span id="totalPoints">Total point(s)= {{ totalPoints }}</span>
+            </div>
+
+            <!-- Boutons de navigation -->
+            <div class="buttons">
+                <a href="/dataJson" class="btn btn-console">Console Tableau</a>
+                <a href="/formDelete" class="btn btn-supprimer">Supprimer</a>
+                <a href="/formUpdate" class="btn btn-modifier">Modifier</a>
+                <a href="/formAdd" class="btn btn-ajouter">Ajouter</a>
+            </div>
+        </div>
+    </body>
+</html>

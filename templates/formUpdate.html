@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Formulaire de modification d'une personne -->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Modifier une personne</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="container form-container">
+            <form action="/updatePerson" method="POST">
+                <!-- id de la personne à modifier -->
+                <p>
+                    <label for="form_id">id:</label>
+                    <input type="number" name="valId" id="form_id" required>
+                </p>
+                <p>
+                    <label for="form_nom">Nom:</label>
+                    <input type="text" name="valNom" id="form_nom" required>
+                </p>
+                <p>
+                    <label for="form_prenom">Prénom:</label>
+                    <input type="text" name="valPrenom" id="form_prenom" required>
+                </p>
+                <p>
+                    <label for="form_points">Points:</label>
+                    <input type="number" step="any" name="valPoints" id="form_points" required>
+                </p>
+                <!-- Annuler : retour à l'accueil -->
+                <input type="submit" value="Edit" class="btn btn-modifier">
+                <a href="/" class="btn btn-annuler">Annuler</a>
+            </form>
+        </div>
+    </body>
+</html>

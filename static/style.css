@@ -1,0 +1,104 @@
+/* Style de la mini-application Gestion Persons */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    margin: 40px;
+}
+
+/* Cadre blanc principal */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 50px 0 15px 0;
+}
+
+/* Tableau des personnes */
+.tablePersons {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tablePersons th {
+    background-color: #0a7bbd;
+    color: #fff;
+    padding: 12px;
+    border-right: 1px solid #fff;
+}
+
+.tablePersons td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.col-num { width: 60px; text-align: center; }
+.col-points { width: 70px; text-align: right; }
+
+/* Pied du tableau */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eee;
+    padding: 12px;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Boutons */
+.buttons {
+    text-align: right;
+    padding: 15px 12px 0 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 7px 10px;
+    margin-left: 6px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-console   { background-color: #b8860b; }
+.btn-supprimer { background-color: #ff0000; }
+.btn-modifier  { background-color: #000; }
+.btn-ajouter   { background-color: #13b513; }
+.btn-annuler   { background-color: #777; }
+
+.btn:hover { opacity: 0.8; }
+
+/* Formulaires */
+.form-container {
+    max-width: 400px;
+    padding: 25px;
+}
+
+.form-container label {
+    display: inline-block;
+    width: 70px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="number"] {
+    padding: 5px;
+    width: 250px;
+}
+
+/* Page JSON */
+.json {
+    background-color: #222;
+    color: #9f9;
+    padding: 15px;
+    margin: 0 12px;
+    overflow: auto;
+}
+
+h2 {
+    margin: -30px 12px 15px 12px;
+}
